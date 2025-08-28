@@ -1,4 +1,4 @@
-# Auto-Sync Development Workflow
+# Auto-Sync Development Workflow*
 
 This guide helps you sync code changes near-instantaneously between your personal computer (with Claude access) and work computer (security-restricted) for seamless development.
 
